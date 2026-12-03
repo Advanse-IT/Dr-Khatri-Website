@@ -80,7 +80,10 @@ export default function NewLocation() {
               Consulting Rooms {!relocated && `— Effective ${RELOCATION_DATE_DISPLAY}`}
             </div>
             <p style={{ fontWeight: 700, color: 'var(--navy)', fontSize: '1.05rem', marginBottom: 4 }}>{NEW_LOCATION.name}</p>
-            <p style={{ color: 'var(--text2)', marginBottom: 16 }}>{NEW_LOCATION.addressLine}</p>
+            <p style={{ color: 'var(--text2)', marginBottom: 8 }}>{NEW_LOCATION.addressLine} · {NEW_LOCATION.level}</p>
+            <p style={{ color: 'var(--text2)', marginBottom: 16, fontSize: '.92rem' }}>
+              Entrances on Bundall Rd and 67 Upton St. <a href="/find-us" style={{ color: 'var(--navy2)', fontWeight: 700 }}>How to find us →</a>
+            </p>
             <p style={{ color: 'var(--text2)' }}>
               Phone: <a href={`tel:${NEW_PHONE.tel}`} style={{ color: 'var(--navy2)', fontWeight: 700 }}>{NEW_PHONE.display}</a>
               {!relocated && <span style={{ color: 'var(--text3)', fontSize: '.85rem' }}> (active from {RELOCATION_DATE_DISPLAY})</span>}

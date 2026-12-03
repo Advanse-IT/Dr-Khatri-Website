@@ -31,6 +31,9 @@ export const NEW_LOCATION = {
   postalCode: '4217',
   mapEmbedQuery: 'Nuevo Medical Bundall, 100 Bundall Road, Bundall QLD 4217',
   mapDirectionsQuery: 'Nuevo Medical Bundall 100 Bundall Road Bundall QLD 4217',
+  // The building has no street number displayed and two street frontages.
+  level: 'Level 1',
+  secondEntrance: '67 Upton Street, Bundall',
 };
 
 // Current consulting/admitting locations — accurate until the relocation date.

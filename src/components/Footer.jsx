@@ -8,7 +8,7 @@ const [johnFlynn, pindara] = OLD_LOCATIONS;
 
 const locationColumn = relocated
   ? `<strong style="color:rgba(255,255,255,.7);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase">Consulting Rooms</strong><br/>
-<strong>${NEW_LOCATION.name}</strong><br/>${NEW_LOCATION.addressLine}<br/><br/>
+<strong>${NEW_LOCATION.name}</strong>, Level 1<br/>${NEW_LOCATION.addressLine}<br/><a href="/find-us" style="color:var(--gold2);font-weight:600">How to find us (2 entrances) →</a><br/><br/>
 <strong style="color:rgba(255,255,255,.7);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase">Admitting Hospitals</strong><br/>
 <strong>John Flynn Private Hospital</strong> — ${johnFlynn.addressLine}<br/>
 <strong>Pindara Private Hospital</strong> — ${pindara.addressLine}<br/><br/>
@@ -55,6 +55,7 @@ const markup = `
 <li><a href="/blog">Blog</a></li>
 <li><a href="/faq">FAQ</a></li>
 <li><a href="/contact">Contact</a></li>
+<li><a href="/find-us">How to Find Us</a></li>
 <li><a href="/legal">Privacy Policy, Terms of Use &amp; Medical Disclaimer</a></li>
 </ul></div>
 <div class="fg-col"><h4>Location</h4>

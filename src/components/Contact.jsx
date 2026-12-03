@@ -12,7 +12,7 @@ const introText = relocated
   : `Dr Khatri consults and holds admitting rights at <strong>John Flynn Private Hospital</strong> (Tugun) and <strong>Pindara Private Hospital</strong> (Benowa), ensuring patients across the Gold Coast have convenient access to expert cardiac care. A GP referral is required for consultations.`;
 
 const consultingRoomsCard = relocated
-  ? `<div class="cc"><svg aria-hidden="true" class="cc-icon"><use href="#ic-pin"/></svg><div><div class="cc-lbl">Consulting Rooms</div><div class="cc-val"><strong>${NEW_LOCATION.name}</strong><br/>${NEW_LOCATION.addressLine}</div></div></div>`
+  ? `<div class="cc"><svg aria-hidden="true" class="cc-icon"><use href="#ic-pin"/></svg><div><div class="cc-lbl">Consulting Rooms</div><div class="cc-val"><strong>${NEW_LOCATION.name}</strong>, Level 1<br/>${NEW_LOCATION.addressLine}<br/>Entrances on Bundall Rd and 67 Upton St. Parking on the ground level, with an escalator and two lifts to Level 1.<br/><a class="cc-lnk" href="/find-us">Step-by-step directions and photos →</a></div></div></div>`
   : '';
 
 const relocationNotice = !relocated

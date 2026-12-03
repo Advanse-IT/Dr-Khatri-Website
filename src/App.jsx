@@ -28,6 +28,7 @@ import AdminLogin from './components/blog/AdminLogin.jsx';
 import AdminDashboard from './components/blog/AdminDashboard.jsx';
 import StructuredData from './components/StructuredData.jsx';
 import NewLocation from './pages/NewLocation.jsx';
+import FindUs from './pages/FindUs.jsx';
 // Lazy-loaded: pulls in the Tiptap rich text editor, only needed on this
 // one admin route — keeps it out of the public site's main bundle.
 const PostEditor = lazy(() => import('./components/blog/PostEditor.jsx'));
@@ -207,6 +208,7 @@ export default function App() {
       <Route path="/legal" element={<SectionPage sectionId="legal-information" title="Legal Information | Dr. Shailesh Khatri" description="Website information, privacy policy, terms of use, and AHPRA compliance details." path="/legal" />} />
       <Route path="/leave-a-review" element={<LeaveReviewPage />} />
       <Route path="/new-location" element={<NewLocation />} />
+      <Route path="/find-us" element={<FindUs />} />
       <Route path="/review-qr" element={<ReviewQrKioskPage />} />
       <Route path="/blog" element={<BlogList />} />
       <Route path="/blog/:slug" element={<BlogPost />} />
