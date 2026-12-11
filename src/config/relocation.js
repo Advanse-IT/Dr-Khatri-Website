@@ -36,6 +36,14 @@ export const NEW_LOCATION = {
   secondEntrance: '67 Upton Street, Bundall',
 };
 
+// Consulting rooms hours at Bundall.
+export const NEW_HOURS = {
+  display: 'Monday to Friday, 7:30 am to 5:00 pm',
+  days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+  opens: '07:30',
+  closes: '17:00',
+};
+
 // Current consulting/admitting locations — accurate until the relocation date.
 export const OLD_LOCATIONS = [
   {

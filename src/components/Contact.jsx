@@ -1,5 +1,5 @@
 import RawHtml from './RawHtml.jsx';
-import { isRelocated, currentPhone, NEW_LOCATION, OLD_LOCATIONS, RELOCATION_DATE_DISPLAY } from '../config/relocation.js';
+import { isRelocated, currentPhone, NEW_LOCATION, NEW_HOURS, OLD_LOCATIONS, RELOCATION_DATE_DISPLAY } from '../config/relocation.js';
 
 const relocated = isRelocated();
 const phone = currentPhone();
@@ -47,7 +47,7 @@ const markup = `
 <div class="cc-stack" style="margin-top:20px">
 ${consultingRoomsCard}
 ${relocationNotice}
-<div class="cc"><svg aria-hidden="true" class="cc-icon"><use href="#ic-calendar"></use></svg><div><div class="cc-lbl">Appointments</div><div class="cc-val">Phone <a class="cc-lnk" href="tel:${phone.tel}">${phone.display}</a><br/>GP referral required</div></div></div>
+<div class="cc"><svg aria-hidden="true" class="cc-icon"><use href="#ic-calendar"></use></svg><div><div class="cc-lbl">Appointments</div><div class="cc-val">Phone <a class="cc-lnk" href="tel:${phone.tel}">${phone.display}</a><br/>${relocated ? NEW_HOURS.display + '<br/>' : ''}GP referral required</div></div></div>
 <div class="cc hl"><svg aria-hidden="true" class="cc-icon"><use href="#ic-emergency"></use></svg><div><div class="cc-lbl">24 / 7 Cardiac Emergency</div><div class="cc-val">Round-the-clock emergency cardiology at both hospitals. <br/><br/>Life-threatening emergency: call <strong>000</strong> immediately.</div></div></div>
 <div class="cc"><svg aria-hidden="true" class="cc-icon"><use href="#ic-hospital"></use></svg><div><div class="cc-lbl">Hospitals — Inpatient Care &amp; Procedures</div><div class="cc-val">Dr Khatri operates and treats inpatients at:<br/><br/><strong>John Flynn Private Hospital</strong><br/>${johnFlynn.addressLine}<br/><br/><strong>Pindara Private Hospital</strong><br/>${pindara.addressLine}</div></div></div>
 </div>

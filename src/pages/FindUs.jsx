@@ -7,7 +7,7 @@ import MobileBottomBar from '../components/MobileBottomBar.jsx';
 import DirectionsPicker from '../components/DirectionsPicker.jsx';
 import CookieConsent from '../components/CookieConsent.jsx';
 import useSiteEffects from '../hooks/useSiteEffects.js';
-import { NEW_LOCATION, NEW_PHONE } from '../config/relocation.js';
+import { NEW_LOCATION, NEW_PHONE, NEW_HOURS } from '../config/relocation.js';
 
 const googleMaps = `https://maps.google.com/?q=${encodeURIComponent(NEW_LOCATION.mapDirectionsQuery)}`;
 const appleMaps = `https://maps.apple.com/?q=${encodeURIComponent(NEW_LOCATION.name)}&address=${encodeURIComponent(NEW_LOCATION.addressLine)}`;
@@ -17,6 +17,7 @@ const facts = [
   { icon: '#ic-pin', label: 'Second entrance', value: '67 Upton St, Bundall' },
   { icon: '#ic-hospital', label: 'Parking', value: 'Ground level' },
   { icon: '#ic-care', label: 'Our rooms', value: 'Level 1 · Nuevo Medical' },
+  { icon: '#ic-clock', label: 'Hours', value: 'Mon–Fri, 7:30 am – 5:00 pm' },
 ];
 
 const steps = [
@@ -48,6 +49,12 @@ const schema = {
     postalCode: NEW_LOCATION.postalCode,
     addressCountry: 'AU',
   },
+  openingHoursSpecification: [{
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: NEW_HOURS.days,
+    opens: NEW_HOURS.opens,
+    closes: NEW_HOURS.closes,
+  }],
   hasMap: googleMaps,
   amenityFeature: [
     { '@type': 'LocationFeatureSpecification', name: 'Ground level parking', value: true },
@@ -119,6 +126,7 @@ export default function FindUs() {
               Call {NEW_PHONE.display}
             </a>
           </div>
+          <p style={{ color: 'var(--text2)', fontSize: '.9rem', marginTop: 12 }}>Consulting rooms open {NEW_HOURS.display}. For a cardiac emergency, call <strong>000</strong>.</p>
 
           <h2 style={{ fontSize: '1.4rem', fontWeight: 800, color: 'var(--navy)', margin: '44px 0 16px' }}>Getting here, step by step</h2>
           <ol className="fu-steps">
